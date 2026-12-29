@@ -13,7 +13,7 @@ It is for players on console or PC who want a checklist beside their game or gui
 - Search, filters, spoiler hiding, warnings before things lock, trophies that tick themselves, your own goals, daily copies, backup and restore
 - No account; progress stays in the browser
 
-## Pro
+## Premium
 - $3.99 a month, $19.99 a year, or $34.99 once for lifetime use
 - Unlimited checkoffs, up to 100 profiles per game, sync between computers through Chrome, notes, own route order, missables placed in the mission list, read-only share links
 
