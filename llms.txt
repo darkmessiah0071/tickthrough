@@ -1,0 +1,24 @@
+# Tickthrough
+
+> A Chrome extension that tracks 100% completion, trophies and permanent campaign bonuses for video games, in a popup or Chrome's side panel. Unofficial and fan-made.
+
+It is for players on console or PC who want a checklist beside their game or guide. It runs in Chrome on a computer, not on phones.
+
+## Supported games
+- Grand Theft Auto VI: 35 requirements for 100%, 55 trophies, 92 story missions, 28 missable extras
+- Path of Exile 2: 28 permanent campaign bonuses across six acts, 13 endgame bosses
+
+## Basic, included with the extension
+- 150 checkoffs, one profile per game
+- Search, filters, spoiler hiding, warnings before things lock, trophies that tick themselves, your own goals, daily copies, backup and restore
+- No account; progress stays in the browser
+
+## Pro
+- $3.99 a month, $19.99 a year, or $34.99 once for lifetime use
+- Unlimited checkoffs, up to 100 profiles per game, sync between computers through Chrome, notes, own route order, missables placed in the mission list, read-only share links
+
+## Pages
+- [Home](https://darkmessiah0071.github.io/tickthrough/)
+- [Privacy policy](https://darkmessiah0071.github.io/tickthrough/privacy.html)
+- [Terms of service](https://darkmessiah0071.github.io/tickthrough/terms.html)
+- [Support](https://darkmessiah0071.github.io/tickthrough/support.html)

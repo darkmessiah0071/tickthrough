@@ -1,0 +1,4359 @@
+{
+ "schemaVersion": 1,
+ "packVersion": "1.2.0",
+ "slug": "gta-vi",
+ "gameName": "Grand Theft Auto VI",
+ "shortName": "GTA VI",
+ "publisher": "Rockstar Games or Take-Two Interactive",
+ "gameVersion": "Launch version, November 2026",
+ "profileNoun": "Playthrough",
+ "sources": {
+  "timesaver": "https://timesaver.gg/tools/gta-6/completion",
+  "metaforge": "https://metaforge.app/gta-6/checklist",
+  "openleonida": "https://openleonida.com/guides/gta-vi-easiest-trophies-platinum/",
+  "outputlag": "https://outputlag.com/guides/gta-6-trophy-list/",
+  "gtaplaybook": "https://gtaplaybook.com/gta6/missions/",
+  "gamesgg": "https://games.gg/grand-theft-auto-vi/guides/gta-6-missions-list/",
+  "gta6chapters": "https://gta6chapters.com/",
+  "gtaculture": "https://gtaculture.com/guides/gta-6-missables",
+  "discoverleonida": "https://discoverleonida.app/guides/missables/",
+  "vicecityloot": "https://vicecityloot.com/guides/missables"
+ },
+ "categories": [
+  {
+   "id": "story",
+   "name": "Story and tasks"
+  },
+  {
+   "id": "explore",
+   "name": "Exploration and activities"
+  },
+  {
+   "id": "discover",
+   "name": "Discovery"
+  },
+  {
+   "id": "t-master",
+   "name": "Completion"
+  },
+  {
+   "id": "t-story",
+   "name": "Story"
+  },
+  {
+   "id": "t-side",
+   "name": "Side stories"
+  },
+  {
+   "id": "t-activity",
+   "name": "Activities"
+  },
+  {
+   "id": "t-explore",
+   "name": "Exploration"
+  },
+  {
+   "id": "t-crime",
+   "name": "Crime"
+  },
+  {
+   "id": "t-money",
+   "name": "Money"
+  },
+  {
+   "id": "t-secret",
+   "name": "Hidden"
+  },
+  {
+   "id": "c1",
+   "name": "Chapter 1"
+  },
+  {
+   "id": "c2",
+   "name": "Chapter 2"
+  },
+  {
+   "id": "c3",
+   "name": "Chapter 3"
+  },
+  {
+   "id": "c4",
+   "name": "Chapter 4"
+  },
+  {
+   "id": "c5",
+   "name": "Chapter 5"
+  },
+  {
+   "id": "x1",
+   "name": "Chapter 1"
+  },
+  {
+   "id": "x2",
+   "name": "Chapter 2"
+  },
+  {
+   "id": "x3",
+   "name": "Chapter 3"
+  },
+  {
+   "id": "x4",
+   "name": "Chapter 4"
+  }
+ ],
+ "lists": [
+  {
+   "slug": "checklist",
+   "title": "100% checklist",
+   "short": "100%",
+   "intro": "The totals the game asks for. Its own percentage is weighted differently.",
+   "categories": [
+    "story",
+    "explore",
+    "discover"
+   ],
+   "scope": "profile"
+  },
+  {
+   "slug": "trophies",
+   "title": "Trophies",
+   "short": "Trophies",
+   "intro": "Shared by all your playthroughs.",
+   "categories": [
+    "t-master",
+    "t-activity",
+    "t-crime",
+    "t-explore",
+    "t-side",
+    "t-money",
+    "t-story",
+    "t-secret"
+   ],
+   "scope": "account"
+  },
+  {
+   "slug": "missions",
+   "title": "Story missions",
+   "sequence": true,
+   "short": "Missions",
+   "intro": "In a typical play order. Some can be done in a different order.",
+   "categories": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "scope": "profile"
+  },
+  {
+   "slug": "extras",
+   "title": "Chapter extras",
+   "short": "Extras",
+   "intro": "Side jobs and items that lock as the story moves on. None are needed for 100% or trophies.",
+   "categories": [
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ],
+   "scope": "profile"
+  }
+ ],
+ "items": [
+  {
+   "id": "r01",
+   "kind": "check",
+   "name": "Story completion",
+   "summary": "Finish the main story.",
+   "category": "story",
+   "order": 1,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m92",
+    "min": 1
+   }
+  },
+  {
+   "id": "r02",
+   "kind": "counter",
+   "name": "Optional tasks",
+   "summary": "Complete optional missions and side jobs.",
+   "category": "story",
+   "order": 2,
+   "spoiler": 0,
+   "missable": false,
+   "target": 100,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r03",
+   "kind": "counter",
+   "name": "Gang operations",
+   "summary": "Clear every gang operation on the map.",
+   "category": "story",
+   "order": 3,
+   "spoiler": 0,
+   "missable": false,
+   "target": 39,
+   "outOf": 39,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r04",
+   "kind": "counter",
+   "name": "Bank jobs",
+   "summary": "Fully complete each bank job.",
+   "category": "story",
+   "order": 4,
+   "spoiler": 0,
+   "missable": false,
+   "target": 22,
+   "outOf": 22,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r05",
+   "kind": "counter",
+   "name": "Payday loan jobs",
+   "summary": "Fully complete each payday loan job.",
+   "category": "story",
+   "order": 5,
+   "spoiler": 0,
+   "missable": false,
+   "target": 7,
+   "outOf": 7,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r06",
+   "kind": "counter",
+   "name": "Smash and grabs",
+   "summary": "Fully complete smash and grab jobs.",
+   "category": "story",
+   "order": 6,
+   "spoiler": 0,
+   "missable": false,
+   "target": 34,
+   "outOf": 35,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r07",
+   "kind": "counter",
+   "name": "Stick-ups",
+   "summary": "Fully complete stick-ups.",
+   "category": "story",
+   "order": 7,
+   "spoiler": 0,
+   "missable": false,
+   "target": 50,
+   "outOf": 91,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r08",
+   "kind": "counter",
+   "name": "Narcotics fenced",
+   "summary": "Total value of narcotics sold on.",
+   "category": "story",
+   "order": 8,
+   "spoiler": 0,
+   "missable": false,
+   "target": 100000,
+   "unit": "$",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r09",
+   "kind": "counter",
+   "name": "Jewelry fenced",
+   "summary": "Total value of jewelry sold on.",
+   "category": "story",
+   "order": 9,
+   "spoiler": 0,
+   "missable": false,
+   "target": 100000,
+   "unit": "$",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r10",
+   "kind": "counter",
+   "name": "Marked bills fenced",
+   "summary": "Total value of marked bills laundered.",
+   "category": "story",
+   "order": 10,
+   "spoiler": 0,
+   "missable": false,
+   "target": 250000,
+   "unit": "$",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r11",
+   "kind": "counter",
+   "name": "Vaults hit",
+   "summary": "Rob every bank vault.",
+   "category": "story",
+   "order": 11,
+   "spoiler": 0,
+   "missable": false,
+   "target": 8,
+   "outOf": 8,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r12",
+   "kind": "counter",
+   "name": "Vehicles fenced",
+   "summary": "Total value of stolen vehicles sold on.",
+   "category": "story",
+   "order": 12,
+   "spoiler": 0,
+   "missable": false,
+   "target": 200000,
+   "unit": "$",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r13",
+   "kind": "counter",
+   "name": "Kenton sets",
+   "summary": "Complete these collection sets.",
+   "category": "explore",
+   "order": 13,
+   "spoiler": 0,
+   "missable": false,
+   "target": 5,
+   "outOf": 7,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r14",
+   "kind": "counter",
+   "name": "Collectible card sets",
+   "summary": "Find complete sets of cards.",
+   "category": "explore",
+   "order": 14,
+   "spoiler": 0,
+   "missable": false,
+   "target": 15,
+   "outOf": 18,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r15",
+   "kind": "counter",
+   "name": "WAiNK locations",
+   "summary": "Scan locations with the in-game app.",
+   "category": "explore",
+   "order": 15,
+   "spoiler": 0,
+   "missable": false,
+   "target": 100,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r16",
+   "kind": "counter",
+   "name": "Underwater discoveries",
+   "summary": "Find every underwater discovery.",
+   "category": "explore",
+   "order": 16,
+   "spoiler": 0,
+   "missable": false,
+   "target": 33,
+   "outOf": 33,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r17",
+   "kind": "counter",
+   "name": "Magazines, books and comics",
+   "summary": "Find readable collectibles.",
+   "category": "explore",
+   "order": 17,
+   "spoiler": 0,
+   "missable": false,
+   "target": 30,
+   "outOf": 34,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r18",
+   "kind": "counter",
+   "name": "Meditation spots",
+   "summary": "Meditate at marked spots.",
+   "category": "explore",
+   "order": 18,
+   "spoiler": 0,
+   "missable": false,
+   "target": 15,
+   "outOf": 18,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r19",
+   "kind": "counter",
+   "name": "Cocaine flamingos",
+   "summary": "Destroy the hidden flamingos.",
+   "category": "explore",
+   "order": 19,
+   "spoiler": 0,
+   "missable": false,
+   "target": 100,
+   "outOf": 125,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r20",
+   "kind": "counter",
+   "name": "Unique playlists",
+   "summary": "Complete both playlists.",
+   "category": "explore",
+   "order": 20,
+   "spoiler": 0,
+   "missable": false,
+   "target": 2,
+   "outOf": 2,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r21",
+   "kind": "counter",
+   "name": "Discovered styles",
+   "summary": "Discover character styles.",
+   "category": "explore",
+   "order": 21,
+   "spoiler": 0,
+   "missable": false,
+   "target": 70,
+   "outOf": 79,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r22",
+   "kind": "counter",
+   "name": "Unique races won",
+   "summary": "Win different races.",
+   "category": "explore",
+   "order": 22,
+   "spoiler": 0,
+   "missable": false,
+   "target": 30,
+   "outOf": 40,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r23",
+   "kind": "counter",
+   "name": "Race challenge golds",
+   "summary": "Earn gold medals in race challenges.",
+   "category": "explore",
+   "order": 23,
+   "spoiler": 0,
+   "missable": false,
+   "target": 10,
+   "outOf": 13,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r24",
+   "kind": "counter",
+   "name": "Shooting range golds",
+   "summary": "Earn gold in every shooting range challenge.",
+   "category": "explore",
+   "order": 24,
+   "spoiler": 0,
+   "missable": false,
+   "target": 42,
+   "outOf": 42,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r25",
+   "kind": "counter",
+   "name": "Video games played",
+   "summary": "Play each playable arcade or video game.",
+   "category": "explore",
+   "order": 25,
+   "spoiler": 0,
+   "missable": false,
+   "target": 4,
+   "outOf": 4,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r26",
+   "kind": "counter",
+   "name": "Pool opponents",
+   "summary": "Beat different pool opponents.",
+   "category": "explore",
+   "order": 26,
+   "spoiler": 0,
+   "missable": false,
+   "target": 5,
+   "outOf": 7,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r27",
+   "kind": "counter",
+   "name": "Mini golf locations",
+   "summary": "Play at different mini golf courses.",
+   "category": "explore",
+   "order": 27,
+   "spoiler": 0,
+   "missable": false,
+   "target": 2,
+   "outOf": 3,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r28",
+   "kind": "counter",
+   "name": "Basketball hoops",
+   "summary": "Score at different hoops.",
+   "category": "explore",
+   "order": 28,
+   "spoiler": 0,
+   "missable": false,
+   "target": 90,
+   "outOf": 100,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r29",
+   "kind": "counter",
+   "name": "Drone time trials",
+   "summary": "Complete every drone time trial.",
+   "category": "explore",
+   "order": 29,
+   "spoiler": 0,
+   "missable": false,
+   "target": 42,
+   "outOf": 42,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r30",
+   "kind": "counter",
+   "name": "Stunts",
+   "summary": "Complete stunts around the map.",
+   "category": "explore",
+   "order": 30,
+   "spoiler": 0,
+   "missable": false,
+   "target": 300,
+   "outOf": 397,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r31",
+   "kind": "counter",
+   "name": "Challenges",
+   "summary": "Complete in-game challenges.",
+   "category": "explore",
+   "order": 31,
+   "spoiler": 0,
+   "missable": false,
+   "target": 70,
+   "outOf": 80,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r32",
+   "kind": "counter",
+   "name": "Bret's target decks",
+   "summary": "Complete every target deck.",
+   "category": "explore",
+   "order": 32,
+   "spoiler": 0,
+   "missable": false,
+   "target": 15,
+   "outOf": 15,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r33",
+   "kind": "counter",
+   "name": "Base model vehicles",
+   "summary": "Scan different base model vehicles.",
+   "category": "discover",
+   "order": 33,
+   "spoiler": 0,
+   "missable": false,
+   "target": 200,
+   "outOf": 277,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r34",
+   "kind": "counter",
+   "name": "Standard issue weapons",
+   "summary": "Find different standard weapons.",
+   "category": "discover",
+   "order": 34,
+   "spoiler": 0,
+   "missable": false,
+   "target": 50,
+   "outOf": 66,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "r35",
+   "kind": "counter",
+   "name": "Animals",
+   "summary": "Study different animals.",
+   "category": "discover",
+   "order": 35,
+   "spoiler": 0,
+   "missable": false,
+   "target": 100,
+   "outOf": 255,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "timesaver",
+     "metaforge"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t01",
+   "kind": "check",
+   "name": "Vice Got a Price!",
+   "summary": "Earn every other trophy.",
+   "category": "t-master",
+   "order": 1,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "platinum",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "list": "trophies"
+   }
+  },
+  {
+   "id": "t02",
+   "kind": "check",
+   "name": "A Long Road",
+   "summary": "Reach 100% completion.",
+   "category": "t-master",
+   "order": 2,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "gold",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "list": "checklist"
+   }
+  },
+  {
+   "id": "t03",
+   "kind": "check",
+   "name": "Cunning Stunts",
+   "summary": "Complete 250 stunts.",
+   "category": "t-activity",
+   "order": 3,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "silver",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "r30",
+    "min": 250
+   }
+  },
+  {
+   "id": "t04",
+   "kind": "check",
+   "name": "The Shootist",
+   "summary": "Earn gold in every shooting range challenge.",
+   "category": "t-activity",
+   "order": 4,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "silver",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "r24",
+    "min": 42
+   }
+  },
+  {
+   "id": "t05",
+   "kind": "check",
+   "name": "Maximum Withdrawal",
+   "summary": "Rob five bank vaults.",
+   "category": "t-crime",
+   "order": 5,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "silver",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "r11",
+    "min": 5
+   }
+  },
+  {
+   "id": "t06",
+   "kind": "check",
+   "name": "Strangers & Freaks",
+   "summary": "Finish eight stranger storylines.",
+   "category": "t-side",
+   "order": 6,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "silver",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t07",
+   "kind": "check",
+   "name": "Don't Touch My Deck",
+   "summary": "Complete three card sets.",
+   "category": "t-explore",
+   "order": 7,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "silver",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "r14",
+    "min": 3
+   }
+  },
+  {
+   "id": "t08",
+   "kind": "check",
+   "name": "You WAiNKer!",
+   "summary": "Scan 100 WAiNK locations.",
+   "category": "t-explore",
+   "order": 8,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "silver",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "r15",
+    "min": 100
+   }
+  },
+  {
+   "id": "t09",
+   "kind": "check",
+   "name": "Master of None",
+   "summary": "Try every type of activity once.",
+   "category": "t-activity",
+   "order": 9,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t10",
+   "kind": "check",
+   "name": "Earn Cash, Not Kudos",
+   "summary": "Win 20 different races.",
+   "category": "t-activity",
+   "order": 10,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "r22",
+    "min": 20
+   }
+  },
+  {
+   "id": "t11",
+   "kind": "check",
+   "name": "Hot Together",
+   "summary": "Escape a four-star wanted level with your partner.",
+   "category": "t-crime",
+   "order": 11,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t12",
+   "kind": "check",
+   "name": "Retail Therapy",
+   "summary": "Rob three shops with your partner while still wanted.",
+   "category": "t-crime",
+   "order": 12,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t13",
+   "kind": "check",
+   "name": "Whip It Good",
+   "summary": "Discover 100 vehicles.",
+   "category": "t-explore",
+   "order": 13,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "r33",
+    "min": 100
+   }
+  },
+  {
+   "id": "t14",
+   "kind": "check",
+   "name": "The Goodtime State",
+   "summary": "Uncover the whole map.",
+   "category": "t-explore",
+   "order": 14,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t15",
+   "kind": "check",
+   "name": "Pest Control",
+   "summary": "Rob one operation belonging to each gang.",
+   "category": "t-crime",
+   "order": 15,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t16",
+   "kind": "check",
+   "name": "Dime on the Dollar",
+   "summary": "Launder $250,000 in marked bills.",
+   "category": "t-money",
+   "order": 16,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "r10",
+    "min": 250000
+   }
+  },
+  {
+   "id": "t17",
+   "kind": "check",
+   "name": "Top Fun",
+   "summary": "Win a drone race at every drone race location.",
+   "category": "t-activity",
+   "order": 17,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t18",
+   "kind": "check",
+   "name": "Treat Yo Self",
+   "summary": "Spend $100,000 across shops.",
+   "category": "t-money",
+   "order": 18,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t19",
+   "kind": "check",
+   "name": "Little Boxes",
+   "summary": "Buy every garage property.",
+   "category": "t-money",
+   "order": 19,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t20",
+   "kind": "check",
+   "name": "On the Spot",
+   "summary": "Register ten vehicles to the scooter app.",
+   "category": "t-money",
+   "order": 20,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t21",
+   "kind": "check",
+   "name": "Baited My Tackle",
+   "summary": "Beat Cal at fishing.",
+   "category": "t-side",
+   "order": 21,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t22",
+   "kind": "check",
+   "name": "Stick Fiddler",
+   "summary": "Complete an arcade game.",
+   "category": "t-activity",
+   "order": 22,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t23",
+   "kind": "check",
+   "name": "Positive Mental Attitude",
+   "summary": "Meditate at every meditation spot.",
+   "category": "t-activity",
+   "order": 23,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t24",
+   "kind": "check",
+   "name": "Gunslinger",
+   "summary": "Get five kills in one use of Combat Focus.",
+   "category": "t-crime",
+   "order": 24,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t25",
+   "kind": "check",
+   "name": "Sneakthief",
+   "summary": "Rob a jewelry store without being detected.",
+   "category": "t-crime",
+   "order": 25,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t26",
+   "kind": "check",
+   "name": "A Classic Blitz Play",
+   "summary": "Rob an armored truck and get away.",
+   "category": "t-crime",
+   "order": 26,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t27",
+   "kind": "check",
+   "name": "One Last Thing",
+   "summary": "Complete 50 challenges.",
+   "category": "t-activity",
+   "order": 27,
+   "spoiler": 0,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "r31",
+    "min": 50
+   }
+  },
+  {
+   "id": "t28",
+   "kind": "check",
+   "name": "Just Like Paradise",
+   "summary": "Complete the mission Gone Fishing.",
+   "category": "t-story",
+   "order": 28,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m02",
+    "min": 1
+   }
+  },
+  {
+   "id": "t29",
+   "kind": "check",
+   "name": "Paradise Lost",
+   "summary": "Complete Chapter 1.",
+   "category": "t-story",
+   "order": 29,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m22",
+    "min": 1
+   }
+  },
+  {
+   "id": "t30",
+   "kind": "check",
+   "name": "T**s Ass Drug Money",
+   "summary": "Complete Chapter 2.",
+   "category": "t-story",
+   "order": 30,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m33",
+    "min": 1
+   }
+  },
+  {
+   "id": "t31",
+   "kind": "check",
+   "name": "Vice City, Baby!",
+   "summary": "Complete Chapter 3.",
+   "category": "t-story",
+   "order": 31,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m59",
+    "min": 1
+   }
+  },
+  {
+   "id": "t32",
+   "kind": "check",
+   "name": "Top of the World, Ma",
+   "summary": "Complete Chapter 4.",
+   "category": "t-story",
+   "order": 32,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m85",
+    "min": 1
+   }
+  },
+  {
+   "id": "t33",
+   "kind": "check",
+   "name": "You Gotta Know When to Get Off",
+   "summary": "Complete the final mission.",
+   "category": "t-story",
+   "order": 33,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "gold",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m92",
+    "min": 1
+   }
+  },
+  {
+   "id": "t34",
+   "kind": "check",
+   "name": "Trust",
+   "summary": "Complete the mission Breakfast Run.",
+   "category": "t-story",
+   "order": 34,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m30",
+    "min": 1
+   }
+  },
+  {
+   "id": "t35",
+   "kind": "check",
+   "name": "Break the Bank",
+   "summary": "Complete the mission The Cartel Heist.",
+   "category": "t-story",
+   "order": 35,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m59",
+    "min": 1
+   }
+  },
+  {
+   "id": "t36",
+   "kind": "check",
+   "name": "Family Matters",
+   "summary": "Complete the mission Child's Play.",
+   "category": "t-story",
+   "order": 36,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m76",
+    "min": 1
+   }
+  },
+  {
+   "id": "t37",
+   "kind": "check",
+   "name": "DWNFALL",
+   "summary": "Complete the mission Headliners.",
+   "category": "t-story",
+   "order": 37,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m82",
+    "min": 1
+   }
+  },
+  {
+   "id": "t38",
+   "kind": "check",
+   "name": "Hi-Jacked",
+   "summary": "Complete the mission VCIA Takedown.",
+   "category": "t-story",
+   "order": 38,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m83",
+    "min": 1
+   }
+  },
+  {
+   "id": "t39",
+   "kind": "check",
+   "name": "Snow Storm",
+   "summary": "Complete the mission Operation Savage Glory.",
+   "category": "t-story",
+   "order": 39,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "auto": {
+    "item": "m90",
+    "min": 1
+   }
+  },
+  {
+   "id": "t40",
+   "kind": "check",
+   "name": "This Was No Boat Accident",
+   "summary": "Finish Kenton's last mission.",
+   "category": "t-side",
+   "order": 40,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t41",
+   "kind": "check",
+   "name": "The Lone Rider",
+   "summary": "Finish Billy's last mission.",
+   "category": "t-side",
+   "order": 41,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t42",
+   "kind": "check",
+   "name": "Road to Rehabilitation",
+   "summary": "Finish Andy's last mission.",
+   "category": "t-side",
+   "order": 42,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t43",
+   "kind": "check",
+   "name": "Supply & Demand",
+   "summary": "Finish Randy's last mission.",
+   "category": "t-side",
+   "order": 43,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t44",
+   "kind": "check",
+   "name": "Spin On This!",
+   "summary": "Finish Tyrone's last mission.",
+   "category": "t-side",
+   "order": 44,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t45",
+   "kind": "check",
+   "name": "Fair Game",
+   "summary": "Hunt a unique animal for Bret.",
+   "category": "t-side",
+   "order": 45,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t46",
+   "kind": "check",
+   "name": "Catch Me If You Can",
+   "summary": "Take and fly a passenger jet from the airport.",
+   "category": "t-secret",
+   "order": 46,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t47",
+   "kind": "check",
+   "name": "Challenging Tank",
+   "summary": "Get into a military tank and fight.",
+   "category": "t-secret",
+   "order": 47,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t48",
+   "kind": "check",
+   "name": "Let's Go Bowling",
+   "summary": "Rob the bowling alley operation, then lose the police.",
+   "category": "t-secret",
+   "order": 48,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t49",
+   "kind": "check",
+   "name": "Personal Best",
+   "summary": "Max out Strength for both characters.",
+   "category": "t-secret",
+   "order": 49,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t50",
+   "kind": "check",
+   "name": "Actions Speak Louder",
+   "summary": "Build up 500 actions on your criminal profile.",
+   "category": "t-secret",
+   "order": 50,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t51",
+   "kind": "check",
+   "name": "In the Beginning…",
+   "summary": "Order a cocktail at a rooftop bar in Ocean Beach.",
+   "category": "t-secret",
+   "order": 51,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "openleonida",
+     "outputlag"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t52",
+   "kind": "check",
+   "name": "Capital Offense",
+   "summary": "Drive a showroom car out through the window.",
+   "category": "t-secret",
+   "order": 52,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "single-source",
+    "sources": [
+     "openleonida"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t53",
+   "kind": "check",
+   "name": "Bad Luck, I Guess",
+   "summary": "Rob a payday loan shop a second time, on foot.",
+   "category": "t-secret",
+   "order": 53,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "single-source",
+    "sources": [
+     "openleonida"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t54",
+   "kind": "check",
+   "name": "The Truth Is Out There",
+   "summary": "Drive at night until something unusual happens.",
+   "category": "t-secret",
+   "order": 54,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "single-source",
+    "sources": [
+     "openleonida"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "t55",
+   "kind": "check",
+   "name": "Ten Pin",
+   "summary": "Knock down ten pedestrians.",
+   "category": "t-secret",
+   "order": 55,
+   "spoiler": 2,
+   "missable": false,
+   "tier": "bronze",
+   "verification": {
+    "status": "single-source",
+    "sources": [
+     "openleonida"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m01",
+   "kind": "check",
+   "name": "Prologue",
+   "summary": "",
+   "category": "c1",
+   "order": 1,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m02",
+   "kind": "check",
+   "name": "Gone Fishing",
+   "summary": "",
+   "category": "c1",
+   "order": 2,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m03",
+   "kind": "check",
+   "name": "Gear Up",
+   "summary": "",
+   "category": "c1",
+   "order": 3,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m04",
+   "kind": "check",
+   "name": "Just a Scratch",
+   "summary": "",
+   "category": "c1",
+   "order": 4,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m05",
+   "kind": "check",
+   "name": "Lab Fees",
+   "summary": "",
+   "category": "c1",
+   "order": 5,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m06",
+   "kind": "check",
+   "name": "Unwanted Attention",
+   "summary": "",
+   "category": "c1",
+   "order": 6,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m07",
+   "kind": "check",
+   "name": "Pipework",
+   "summary": "",
+   "category": "c1",
+   "order": 7,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m08",
+   "kind": "check",
+   "name": "Hey Arnold!",
+   "summary": "",
+   "category": "c1",
+   "order": 8,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m09",
+   "kind": "check",
+   "name": "Island Dreams",
+   "summary": "",
+   "category": "c1",
+   "order": 9,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m10",
+   "kind": "check",
+   "name": "Feng Shui",
+   "summary": "",
+   "category": "c1",
+   "order": 10,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m11",
+   "kind": "check",
+   "name": "Coming Home",
+   "summary": "",
+   "category": "c1",
+   "order": 11,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m12",
+   "kind": "check",
+   "name": "Buck Me",
+   "summary": "",
+   "category": "c1",
+   "order": 12,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m13",
+   "kind": "check",
+   "name": "Clean Up After Donnie",
+   "summary": "",
+   "category": "c1",
+   "order": 13,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m14",
+   "kind": "check",
+   "name": "Down to Earth",
+   "summary": "",
+   "category": "c1",
+   "order": 14,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m15",
+   "kind": "check",
+   "name": "Clear Skies",
+   "summary": "",
+   "category": "c1",
+   "order": 15,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m16",
+   "kind": "check",
+   "name": "Day Release",
+   "summary": "",
+   "category": "c1",
+   "order": 16,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m17",
+   "kind": "check",
+   "name": "Swamped",
+   "summary": "",
+   "category": "c1",
+   "order": 17,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m18",
+   "kind": "check",
+   "name": "Don Gone",
+   "summary": "",
+   "category": "c1",
+   "order": 18,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m19",
+   "kind": "check",
+   "name": "Recalibration",
+   "summary": "",
+   "category": "c1",
+   "order": 19,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m20",
+   "kind": "check",
+   "gate": true,
+   "name": "Tourist Trap",
+   "summary": "Ends free roam for Chapter 1 and takes your cash.",
+   "category": "c1",
+   "order": 20,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m21",
+   "kind": "check",
+   "name": "Home Sweet Home",
+   "summary": "",
+   "category": "c1",
+   "order": 21,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m22",
+   "kind": "check",
+   "name": "Discharge Time",
+   "summary": "",
+   "category": "c1",
+   "order": 22,
+   "spoiler": 0,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m23",
+   "kind": "check",
+   "name": "What's in the Bag?",
+   "summary": "",
+   "category": "c2",
+   "order": 23,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m24",
+   "kind": "check",
+   "name": "Ambulance Chaser",
+   "summary": "",
+   "category": "c2",
+   "order": 24,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m25",
+   "kind": "check",
+   "name": "Just Moved In",
+   "summary": "",
+   "category": "c2",
+   "order": 25,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m26",
+   "kind": "check",
+   "name": "Girls' Trip",
+   "summary": "",
+   "category": "c2",
+   "order": 26,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m27",
+   "kind": "check",
+   "name": "Moses",
+   "summary": "",
+   "category": "c2",
+   "order": 27,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m28",
+   "kind": "check",
+   "name": "Daily Driver",
+   "summary": "",
+   "category": "c2",
+   "order": 28,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m29",
+   "kind": "check",
+   "name": "Slam Dunk",
+   "summary": "",
+   "category": "c2",
+   "order": 29,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m30",
+   "kind": "check",
+   "name": "Breakfast Run",
+   "summary": "",
+   "category": "c2",
+   "order": 30,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m31",
+   "kind": "check",
+   "name": "Coffee Break",
+   "summary": "",
+   "category": "c2",
+   "order": 31,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m32",
+   "kind": "check",
+   "name": "Afternoon Delight",
+   "summary": "",
+   "category": "c2",
+   "order": 32,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m33",
+   "kind": "check",
+   "gate": true,
+   "name": "Checking Out",
+   "summary": "Ends Chapter 2 and your stay at the motel.",
+   "category": "c2",
+   "order": 33,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m34",
+   "kind": "check",
+   "name": "Welcome to Vice City",
+   "summary": "",
+   "category": "c3",
+   "order": 34,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m35",
+   "kind": "check",
+   "name": "Dealer's Choice",
+   "summary": "",
+   "category": "c3",
+   "order": 35,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m36",
+   "kind": "check",
+   "name": "Meet the Heders",
+   "summary": "",
+   "category": "c3",
+   "order": 36,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m37",
+   "kind": "check",
+   "name": "Dubious Provenance",
+   "summary": "",
+   "category": "c3",
+   "order": 37,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m38",
+   "kind": "check",
+   "name": "Mami Knows Best",
+   "summary": "",
+   "category": "c3",
+   "order": 38,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m39",
+   "kind": "check",
+   "name": "South Leonida Real Estate",
+   "summary": "",
+   "category": "c3",
+   "order": 39,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m40",
+   "kind": "check",
+   "name": "Tyrone",
+   "summary": "",
+   "category": "c3",
+   "order": 40,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m41",
+   "kind": "check",
+   "name": "Here, Kitty Kitty",
+   "summary": "",
+   "category": "c3",
+   "order": 41,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m42",
+   "kind": "check",
+   "name": "Car Service",
+   "summary": "",
+   "category": "c3",
+   "order": 42,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m43",
+   "kind": "check",
+   "name": "Top Billing",
+   "summary": "",
+   "category": "c3",
+   "order": 43,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m44",
+   "kind": "check",
+   "name": "Boobie Time",
+   "summary": "",
+   "category": "c3",
+   "order": 44,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m45",
+   "kind": "check",
+   "name": "First Impressions",
+   "summary": "",
+   "category": "c3",
+   "order": 45,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m46",
+   "kind": "check",
+   "name": "Caught Slipping",
+   "summary": "",
+   "category": "c3",
+   "order": 46,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m47",
+   "kind": "check",
+   "name": "Crosstown Traffic",
+   "summary": "",
+   "category": "c3",
+   "order": 47,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m48",
+   "kind": "check",
+   "name": "Credit Check",
+   "summary": "",
+   "category": "c3",
+   "order": 48,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m49",
+   "kind": "check",
+   "name": "Steal the Zorrusso for Randy",
+   "summary": "",
+   "category": "c3",
+   "order": 49,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m50",
+   "kind": "check",
+   "name": "Sinfrontera National Bank",
+   "summary": "",
+   "category": "c3",
+   "order": 50,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m51",
+   "kind": "check",
+   "name": "Security Expert",
+   "summary": "",
+   "category": "c3",
+   "order": 51,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m52",
+   "kind": "check",
+   "name": "Ride or Die",
+   "summary": "",
+   "category": "c3",
+   "order": 52,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m53",
+   "kind": "check",
+   "name": "Company Property",
+   "summary": "",
+   "category": "c3",
+   "order": 53,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m54",
+   "kind": "check",
+   "name": "The Missing Link",
+   "summary": "",
+   "category": "c3",
+   "order": 54,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m55",
+   "kind": "check",
+   "name": "Safe Word",
+   "summary": "",
+   "category": "c3",
+   "order": 55,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m56",
+   "kind": "check",
+   "name": "Cooties",
+   "summary": "",
+   "category": "c3",
+   "order": 56,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m57",
+   "kind": "check",
+   "name": "Hidden Charges",
+   "summary": "",
+   "category": "c3",
+   "order": 57,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m58",
+   "kind": "check",
+   "name": "Bricked Up",
+   "summary": "",
+   "category": "c3",
+   "order": 58,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m59",
+   "kind": "check",
+   "gate": true,
+   "name": "The Cartel Heist",
+   "summary": "Ends Chapter 3.",
+   "category": "c3",
+   "order": 59,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m60",
+   "kind": "check",
+   "name": "Ocean Beach",
+   "summary": "",
+   "category": "c4",
+   "order": 60,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m61",
+   "kind": "check",
+   "name": "Another Life",
+   "summary": "",
+   "category": "c4",
+   "order": 61,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m62",
+   "kind": "check",
+   "name": "Company Cars",
+   "summary": "",
+   "category": "c4",
+   "order": 62,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m63",
+   "kind": "check",
+   "name": "Lawyer Up",
+   "summary": "",
+   "category": "c4",
+   "order": 63,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m64",
+   "kind": "check",
+   "name": "Party Hard",
+   "summary": "",
+   "category": "c4",
+   "order": 64,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m65",
+   "kind": "check",
+   "name": "Heavy Lifting",
+   "summary": "",
+   "category": "c4",
+   "order": 65,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m66",
+   "kind": "check",
+   "name": "Photo/Shoot",
+   "summary": "",
+   "category": "c4",
+   "order": 66,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m67",
+   "kind": "check",
+   "name": "Making Gainz",
+   "summary": "",
+   "category": "c4",
+   "order": 67,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m68",
+   "kind": "check",
+   "name": "Blood Sweat and Gear",
+   "summary": "",
+   "category": "c4",
+   "order": 68,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "single-source",
+    "sources": [
+     "gtaplaybook"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m69",
+   "kind": "check",
+   "name": "Watch It",
+   "summary": "",
+   "category": "c4",
+   "order": 69,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m70",
+   "kind": "check",
+   "name": "Amateur Hour",
+   "summary": "",
+   "category": "c4",
+   "order": 70,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m71",
+   "kind": "check",
+   "name": "Cash Injections",
+   "summary": "",
+   "category": "c4",
+   "order": 71,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m72",
+   "kind": "check",
+   "name": "Dirty Work",
+   "summary": "",
+   "category": "c4",
+   "order": 72,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m73",
+   "kind": "check",
+   "name": "Too Much Baggage",
+   "summary": "",
+   "category": "c4",
+   "order": 73,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m74",
+   "kind": "check",
+   "name": "Adventures in Babysitting",
+   "summary": "",
+   "category": "c4",
+   "order": 74,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m75",
+   "kind": "check",
+   "name": "Fresh Evidence",
+   "summary": "",
+   "category": "c4",
+   "order": 75,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m76",
+   "kind": "check",
+   "name": "Child's Play",
+   "summary": "",
+   "category": "c4",
+   "order": 76,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m77",
+   "kind": "check",
+   "name": "Power Play",
+   "summary": "",
+   "category": "c4",
+   "order": 77,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m78",
+   "kind": "check",
+   "name": "Close Surveillance",
+   "summary": "",
+   "category": "c4",
+   "order": 78,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m79",
+   "kind": "check",
+   "name": "Delivery Method",
+   "summary": "",
+   "category": "c4",
+   "order": 79,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m80",
+   "kind": "check",
+   "name": "Team Building",
+   "summary": "",
+   "category": "c4",
+   "order": 80,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m81",
+   "kind": "check",
+   "name": "Fully Catered",
+   "summary": "",
+   "category": "c4",
+   "order": 81,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m82",
+   "kind": "check",
+   "name": "Headliners",
+   "summary": "",
+   "category": "c4",
+   "order": 82,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m83",
+   "kind": "check",
+   "name": "VCIA Takedown",
+   "summary": "",
+   "category": "c4",
+   "order": 83,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m84",
+   "kind": "check",
+   "gate": true,
+   "name": "Sunset",
+   "summary": "Ends free roam for Chapter 4.",
+   "category": "c4",
+   "order": 84,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m85",
+   "kind": "check",
+   "name": "Starting from Zero",
+   "summary": "",
+   "category": "c4",
+   "order": 85,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m86",
+   "kind": "check",
+   "name": "Bird in the Hand",
+   "summary": "",
+   "category": "c5",
+   "order": 86,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m87",
+   "kind": "check",
+   "name": "Taking Liberties",
+   "summary": "",
+   "category": "c5",
+   "order": 87,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m88",
+   "kind": "check",
+   "name": "VC Baby",
+   "summary": "",
+   "category": "c5",
+   "order": 88,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m89",
+   "kind": "check",
+   "name": "Doggie Bag",
+   "summary": "",
+   "category": "c5",
+   "order": 89,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m90",
+   "kind": "check",
+   "name": "Operation Savage Glory",
+   "summary": "",
+   "category": "c5",
+   "order": 90,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m91",
+   "kind": "check",
+   "gate": true,
+   "name": "Protective Custody",
+   "summary": "Starts the finale.",
+   "category": "c5",
+   "order": 91,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "m92",
+   "kind": "check",
+   "name": "The End of the Road",
+   "summary": "",
+   "category": "c5",
+   "order": 92,
+   "spoiler": 2,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaplaybook",
+     "gamesgg",
+     "gta6chapters"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x01",
+   "kind": "check",
+   "name": "Fishing trip cash",
+   "summary": "Pick up the cash in the camp trailer.",
+   "category": "x1",
+   "order": 1,
+   "spoiler": 0,
+   "missable": {
+    "when": "during Gone Fishing",
+    "mission": "m02"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x02",
+   "kind": "check",
+   "name": "Macizo cigars",
+   "summary": "Pick them up at Mandy's place.",
+   "category": "x1",
+   "order": 2,
+   "spoiler": 0,
+   "missable": {
+    "when": "during Pipework",
+    "mission": "m07"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x03",
+   "kind": "check",
+   "name": "House errands",
+   "summary": "Finish the errands at Jason’s house before Lucia arrives.",
+   "category": "x1",
+   "order": 3,
+   "spoiler": 0,
+   "missable": {
+    "when": "before Coming Home",
+    "mission": "m11"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x04",
+   "kind": "check",
+   "name": "Lucia's necklace gift",
+   "summary": "Buy the $475 necklace in Key Lento.",
+   "category": "x1",
+   "order": 4,
+   "spoiler": 0,
+   "missable": {
+    "when": "before Clear Skies",
+    "mission": "m15"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x05",
+   "kind": "check",
+   "name": "Lucia's sunglasses",
+   "summary": "Find them on the yacht.",
+   "category": "x1",
+   "order": 5,
+   "spoiler": 0,
+   "missable": {
+    "when": "during Day Release",
+    "mission": "m16"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x06",
+   "kind": "check",
+   "name": "Ring the Bell!",
+   "summary": "Do this job for Cal in the Keys as soon as it appears.",
+   "category": "x1",
+   "order": 6,
+   "spoiler": 0,
+   "missable": {
+    "when": "before Swamped",
+    "mission": "m17"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x07",
+   "kind": "check",
+   "name": "Donnie's revolver",
+   "summary": "Take the H&L .38 from the trunk of his car.",
+   "category": "x1",
+   "order": 7,
+   "spoiler": 2,
+   "missable": {
+    "when": "during Don Gone",
+    "mission": "m18"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x08",
+   "kind": "check",
+   "name": "Donnie's sunglasses",
+   "summary": "Pick them up in his trailer.",
+   "category": "x1",
+   "order": 8,
+   "spoiler": 2,
+   "missable": {
+    "when": "during Don Gone",
+    "mission": "m18"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x09",
+   "kind": "check",
+   "name": "Get Shirley's Rum",
+   "summary": "Run this errand for Shirley.",
+   "category": "x1",
+   "order": 9,
+   "spoiler": 0,
+   "missable": {
+    "when": "before Tourist Trap",
+    "mission": "m20"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x10",
+   "kind": "check",
+   "name": "Steal the Scooter",
+   "summary": "Shirley's second errand.",
+   "category": "x1",
+   "order": 10,
+   "spoiler": 0,
+   "missable": {
+    "when": "before Tourist Trap",
+    "mission": "m20"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x11",
+   "kind": "check",
+   "name": "Meditate with Lucia",
+   "summary": "Join her on the balcony the morning after Down to Earth.",
+   "category": "x1",
+   "order": 11,
+   "spoiler": 0,
+   "missable": {
+    "when": "before Tourist Trap",
+    "mission": "m20"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x12",
+   "kind": "check",
+   "name": "Five magazines and books",
+   "summary": "Read the ones in Jason’s house. They count towards the 30 needed for 100%.",
+   "category": "x1",
+   "order": 12,
+   "spoiler": 0,
+   "missable": {
+    "when": "before Tourist Trap",
+    "mission": "m20"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x13",
+   "kind": "check",
+   "name": "Move or spend your money",
+   "summary": "Cash and checking are wiped. Savings are kept.",
+   "category": "x1",
+   "order": 13,
+   "spoiler": 0,
+   "missable": {
+    "when": "before Tourist Trap",
+    "mission": "m20"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x14",
+   "kind": "check",
+   "name": "Motel cards",
+   "summary": "Collect the Vicki and Victor Maravilla cards at the motel.",
+   "category": "x2",
+   "order": 14,
+   "spoiler": 1,
+   "missable": {
+    "when": "before Checking Out",
+    "mission": "m33"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x15",
+   "kind": "check",
+   "name": "Motel magazines",
+   "summary": "Read Help Me Help You Help Me and The Wizard Wang.",
+   "category": "x2",
+   "order": 15,
+   "spoiler": 1,
+   "missable": {
+    "when": "before Checking Out",
+    "mission": "m33"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x16",
+   "kind": "check",
+   "name": "Reclaim the necklace",
+   "summary": "Pay the motel bill as Lucia.",
+   "category": "x2",
+   "order": 16,
+   "spoiler": 2,
+   "missable": {
+    "when": "before Checking Out",
+    "mission": "m33"
+   },
+   "verification": {
+    "status": "single-source",
+    "sources": [
+     "discoverleonida"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x17",
+   "kind": "check",
+   "name": "The 1010 murals",
+   "summary": "Start this hunt early. Guides disagree on when it closes.",
+   "category": "x3",
+   "order": 17,
+   "spoiler": 2,
+   "missable": {
+    "when": "before Sinfrontera National Bank",
+    "mission": "m50"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x18",
+   "kind": "check",
+   "name": "Monty's pistol",
+   "summary": "Take it from the photo room.",
+   "category": "x3",
+   "order": 18,
+   "spoiler": 2,
+   "missable": {
+    "when": "during The Missing Link",
+    "mission": "m54"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x19",
+   "kind": "check",
+   "name": "Gil's pistol",
+   "summary": "Open the practice safe for the Kalinga .50.",
+   "category": "x3",
+   "order": 19,
+   "spoiler": 2,
+   "missable": {
+    "when": "during Safe Word",
+    "mission": "m55"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x20",
+   "kind": "check",
+   "name": "Boobie's red bag",
+   "summary": "Grab the $3,500 bag in the first room.",
+   "category": "x3",
+   "order": 20,
+   "spoiler": 2,
+   "missable": {
+    "when": "during Bricked Up",
+    "mission": "m58"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x21",
+   "kind": "check",
+   "name": "Race Against Yago",
+   "summary": "Take this street race when he messages. It is on a timer.",
+   "category": "x3",
+   "order": 21,
+   "spoiler": 2,
+   "missable": {
+    "when": "before its timer runs out",
+    "mission": "m59"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x22",
+   "kind": "check",
+   "name": "Halifax and the statue",
+   "summary": "Hand over the statue to continue his jobs.",
+   "category": "x3",
+   "order": 22,
+   "spoiler": 2,
+   "missable": {
+    "when": "before The Cartel Heist",
+    "mission": "m59"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x23",
+   "kind": "check",
+   "name": "Vanessa's laptop",
+   "summary": "Solve it in the Bayside apartment to unlock a car in the garage.",
+   "category": "x3",
+   "order": 23,
+   "spoiler": 2,
+   "missable": {
+    "when": "before The Cartel Heist",
+    "mission": "m59"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x24",
+   "kind": "check",
+   "name": "Bayside magazines",
+   "summary": "Read Passion B.C. and Two Pricks in the Bush in the apartment.",
+   "category": "x3",
+   "order": 24,
+   "spoiler": 2,
+   "missable": {
+    "when": "before The Cartel Heist",
+    "mission": "m59"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x25",
+   "kind": "check",
+   "name": "Bad Driver!",
+   "summary": "Finish this side mission.",
+   "category": "x4",
+   "order": 25,
+   "spoiler": 2,
+   "missable": {
+    "when": "before Power Play",
+    "mission": "m77"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x26",
+   "kind": "check",
+   "name": "Francisco's LMG 6",
+   "summary": "Pick it up near the crashed truck, before the van.",
+   "category": "x4",
+   "order": 26,
+   "spoiler": 2,
+   "missable": {
+    "when": "during VCIA Takedown",
+    "mission": "m83"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x27",
+   "kind": "check",
+   "name": "This Is a Free Call From…",
+   "summary": "Take this pickup job as Lucia. It is on a timer.",
+   "category": "x4",
+   "order": 27,
+   "spoiler": 2,
+   "missable": {
+    "when": "before its timer runs out",
+    "mission": "m84"
+   },
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gtaculture",
+     "discoverleonida",
+     "vicecityloot"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "x28",
+   "kind": "check",
+   "name": "Pilot Pete's rifle",
+   "summary": "Take the KZ-59 from the back room of his hangar.",
+   "category": "x4",
+   "order": 28,
+   "spoiler": 2,
+   "missable": {
+    "when": "before Sunset",
+    "mission": "m84"
+   },
+   "verification": {
+    "status": "single-source",
+    "sources": [
+     "discoverleonida"
+    ],
+    "checkedAt": "2026-12"
+   }
+  }
+ ]
+}

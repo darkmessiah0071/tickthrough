@@ -1,0 +1,936 @@
+{
+ "schemaVersion": 1,
+ "packVersion": "1.2.0",
+ "slug": "path-of-exile-2",
+ "gameName": "Path of Exile 2",
+ "shortName": "PoE 2",
+ "publisher": "Grinding Gear Games",
+ "gameVersion": "1.0, December 2026",
+ "profileNoun": "Character",
+ "statUnits": {
+  "Cold resistance": "%",
+  "Lightning resistance": "%",
+  "Fire resistance": "%"
+ },
+ "sources": {
+  "allthings": "https://allthings.how/path-of-exile-2-permanent-quest-bonuses/",
+  "atlas": "https://poe2atlas.wiki/rewards/act-1-to-6-rewards-guide/",
+  "gamertagmythras": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-pinnacle-bosses",
+  "raiddex": "https://raiddex.com/en/path-of-exile-2/guides/pinnacle-bosses"
+ },
+ "categories": [
+  {
+   "id": "act1",
+   "name": "Act 1"
+  },
+  {
+   "id": "act2",
+   "name": "Act 2"
+  },
+  {
+   "id": "act3",
+   "name": "Act 3"
+  },
+  {
+   "id": "act4",
+   "name": "Act 4"
+  },
+  {
+   "id": "act5",
+   "name": "Act 5"
+  },
+  {
+   "id": "act6",
+   "name": "Act 6"
+  },
+  {
+   "id": "gate",
+   "name": "On the way"
+  },
+  {
+   "id": "pin",
+   "name": "Pinnacle bosses"
+  }
+ ],
+ "lists": [
+  {
+   "slug": "campaign",
+   "title": "Permanent campaign bonuses",
+   "sequence": true,
+   "short": "Campaign",
+   "intro": "Each character collects these once.",
+   "categories": [
+    "act1",
+    "act2",
+    "act3",
+    "act4",
+    "act5",
+    "act6"
+   ],
+   "scope": "profile"
+  },
+  {
+   "slug": "bosses",
+   "title": "Endgame bosses",
+   "short": "Bosses",
+   "intro": "First kill of each boss on this character.",
+   "categories": [
+    "gate",
+    "pin"
+   ],
+   "scope": "profile"
+  }
+ ],
+ "items": [
+  {
+   "id": "p01",
+   "kind": "check",
+   "name": "Beira of the Rotten Pack",
+   "summary": "Defeat Beira in Clearfell.",
+   "category": "act1",
+   "order": 1,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+10% cold resistance",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Cold resistance",
+    "amount": 10
+   }
+  },
+  {
+   "id": "p02",
+   "kind": "check",
+   "name": "The Crowbell",
+   "summary": "Defeat this optional boss in the Hunting Grounds, then use the book.",
+   "category": "act1",
+   "order": 2,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p03",
+   "kind": "check",
+   "name": "The Lost Lute",
+   "summary": "Find Una's lute in Ogham Farmlands and return it to her.",
+   "category": "act1",
+   "order": 3,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p04",
+   "kind": "check",
+   "name": "The King in the Mists",
+   "summary": "Complete the rituals in Freythorn and use the skull.",
+   "category": "act1",
+   "order": 4,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+30 Spirit",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Spirit",
+    "amount": 30
+   }
+  },
+  {
+   "id": "p05",
+   "kind": "check",
+   "name": "Candlemass",
+   "summary": "Defeat Candlemass in Ogham Manor.",
+   "category": "act1",
+   "order": 5,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+20 maximum Life",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Maximum Life",
+    "amount": 20
+   }
+  },
+  {
+   "id": "p06",
+   "kind": "check",
+   "name": "Kabala, Constrictor Queen",
+   "summary": "Defeat this optional boss in Keth, then use the book.",
+   "category": "act2",
+   "order": 6,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p07",
+   "kind": "check",
+   "name": "Tradition's Toll",
+   "summary": "Find the final letter in Deshar and hand it to Shambrin.",
+   "category": "act2",
+   "order": 7,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p08",
+   "kind": "check",
+   "name": "Sisters of Garukhan",
+   "summary": "Use the shrine in the Spires of Deshar.",
+   "category": "act2",
+   "order": 8,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+10% lightning resistance",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Lightning resistance",
+    "amount": 10
+   }
+  },
+  {
+   "id": "p09",
+   "kind": "check",
+   "name": "Ancient Vows",
+   "summary": "Place both clan relics in the Valley of the Titans and choose a bonus.",
+   "category": "act2",
+   "order": 9,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+1 charm slot and a charm bonus",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "p10",
+   "kind": "check",
+   "name": "Mighty Silverfist",
+   "summary": "Defeat this optional boss in the Jungle Ruins, then use the book.",
+   "category": "act3",
+   "order": 10,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p11",
+   "kind": "check",
+   "name": "Blood Sacrifice",
+   "summary": "Use the Sacrificial Heart at the altar in Aggorat.",
+   "category": "act3",
+   "order": 11,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p12",
+   "kind": "check",
+   "name": "Ignagduk, the Bog Witch",
+   "summary": "Defeat Ignagduk in the Azak Bog and use the skull.",
+   "category": "act3",
+   "order": 12,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+30 Spirit",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Spirit",
+    "amount": 30
+   }
+  },
+  {
+   "id": "p13",
+   "kind": "check",
+   "name": "Blackjaw",
+   "summary": "Defeat Blackjaw in Jiquani's Machinarium and use the Flame Core.",
+   "category": "act3",
+   "order": 13,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+10% fire resistance",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Fire resistance",
+    "amount": 10
+   }
+  },
+  {
+   "id": "p14",
+   "kind": "check",
+   "name": "Venom Draught",
+   "summary": "Finish the Venom Crypts quest and choose one draught.",
+   "category": "act3",
+   "order": 14,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "Stun threshold, ailment threshold or mana regeneration",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "p15",
+   "kind": "check",
+   "name": "The Dark Mists",
+   "summary": "Reach the end of the Dark Mists and use the tome.",
+   "category": "act4",
+   "order": 15,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p16",
+   "kind": "check",
+   "name": "Trial of the Ancestors",
+   "summary": "Complete the trial and collect the reward from Navali.",
+   "category": "act4",
+   "order": 16,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p17",
+   "kind": "check",
+   "name": "The Silent Hall",
+   "summary": "Pay your respects at the Eye of Hinekora.",
+   "category": "act4",
+   "order": 17,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "5% increased maximum Mana",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "p18",
+   "kind": "check",
+   "name": "Goddess of Justice",
+   "summary": "Use the shrine in the abandoned prison and choose one bonus.",
+   "category": "act4",
+   "order": 18,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "30% more recovery from Life or Mana flasks",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "p19",
+   "kind": "check",
+   "name": "The Great White One",
+   "summary": "Hunt it on Whakapanu Island and choose one lesson.",
+   "category": "act4",
+   "order": 19,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "A defence bonus of your choice",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "p20",
+   "kind": "check",
+   "name": "Tawhoa's test",
+   "summary": "Complete the test in the Halls of the Dead.",
+   "category": "act4",
+   "order": 20,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+5 Dexterity or +5% lightning resistance",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "p21",
+   "kind": "check",
+   "name": "Tasalio's test",
+   "summary": "Complete the test in the Halls of the Dead.",
+   "category": "act4",
+   "order": 21,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+5 Intelligence or +5% cold resistance",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "p22",
+   "kind": "check",
+   "name": "Ngamahu's test",
+   "summary": "Complete the test in the Halls of the Dead.",
+   "category": "act4",
+   "order": 22,
+   "spoiler": 0,
+   "missable": false,
+   "reward": "+5 Strength or +5% fire resistance",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "p23",
+   "kind": "check",
+   "name": "The Cisterns",
+   "summary": "Clear the blockage and use the vial.",
+   "category": "act5",
+   "order": 23,
+   "spoiler": 2,
+   "missable": false,
+   "reward": "5% increased maximum Life",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "p24",
+   "kind": "check",
+   "name": "Dear Veronica",
+   "summary": "Defeat Thrax, then collect the book.",
+   "category": "act5",
+   "order": 24,
+   "spoiler": 2,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p25",
+   "kind": "check",
+   "name": "The Blighted Crypt",
+   "summary": "Destroy the source of the blight and use the skull.",
+   "category": "act5",
+   "order": 25,
+   "spoiler": 2,
+   "missable": false,
+   "reward": "+40 Spirit",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Spirit",
+    "amount": 40
+   }
+  },
+  {
+   "id": "p26",
+   "kind": "check",
+   "name": "Pleasure and Pain",
+   "summary": "Finish the Den of Pleasure and use the book.",
+   "category": "act5",
+   "order": 26,
+   "spoiler": 2,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p27",
+   "kind": "check",
+   "name": "Oriana's Dream",
+   "summary": "Defeat Oriana.",
+   "category": "act6",
+   "order": 27,
+   "spoiler": 2,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "p28",
+   "kind": "check",
+   "name": "Speak to Doryani",
+   "summary": "After the final boss, collect the book from Doryani.",
+   "category": "act6",
+   "order": 28,
+   "spoiler": 2,
+   "missable": false,
+   "reward": "2 weapon set passive points",
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "allthings",
+     "atlas"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "effect": {
+    "stat": "Weapon set passive points",
+    "amount": 2
+   }
+  },
+  {
+   "id": "b01",
+   "kind": "check",
+   "name": "The King in the Mists",
+   "summary": "Fight it in the Crux of Nothingness. Leads to the Bodach.",
+   "category": "gate",
+   "order": 1,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "Needs the Head of the King"
+  },
+  {
+   "id": "b02",
+   "kind": "check",
+   "name": "Olroth",
+   "summary": "Reach him through Expedition Logbooks. Leads to the Aberration.",
+   "category": "gate",
+   "order": 2,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "b03",
+   "kind": "check",
+   "name": "Phyx, Sentinel of the Spark",
+   "summary": "Guards the Patriarch Halls. Drops half of the Origin Core.",
+   "category": "gate",
+   "order": 3,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "single-source",
+    "sources": [
+     "gamertagmythras"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "b04",
+   "kind": "check",
+   "name": "Phya, Sentinel of the Cradle",
+   "summary": "Guards the Matriarch Halls. Drops half of the Origin Core.",
+   "category": "gate",
+   "order": 4,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "single-source",
+    "sources": [
+     "gamertagmythras"
+    ],
+    "checkedAt": "2026-12"
+   }
+  },
+  {
+   "id": "b05",
+   "kind": "check",
+   "name": "The Arbiter of Ash",
+   "summary": "Burning Monolith, area level 74.",
+   "category": "pin",
+   "order": 5,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "Needs three Crisis Fragments"
+  },
+  {
+   "id": "b06",
+   "kind": "check",
+   "name": "The Arbiter of Divinity",
+   "summary": "Origin Tower, area level 79.",
+   "category": "pin",
+   "order": 6,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "Needs the Origin Core"
+  },
+  {
+   "id": "b07",
+   "kind": "check",
+   "name": "Xesht, We That Are One",
+   "summary": "Breach. Twisted Domain, area level 79.",
+   "category": "pin",
+   "order": 7,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "Needs a Breachlord Sac"
+  },
+  {
+   "id": "b08",
+   "kind": "check",
+   "name": "The Raven Trickster",
+   "summary": "Delirium. Withered Willow, area level 79.",
+   "category": "pin",
+   "order": 8,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "Needs Raven's Reflection"
+  },
+  {
+   "id": "b09",
+   "kind": "check",
+   "name": "The Bodach",
+   "summary": "Ritual. Caer Tarth, area level 79.",
+   "category": "pin",
+   "order": 9,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "Needs five effigy pieces, or five Call of the Shadows"
+  },
+  {
+   "id": "b10",
+   "kind": "check",
+   "name": "The Aberration",
+   "summary": "Expedition. Ruins of Kingsmarch, area level 79.",
+   "category": "pin",
+   "order": 10,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "Needs the Triskelion Reforged"
+  },
+  {
+   "id": "b11",
+   "kind": "check",
+   "name": "Vessel of Kulemak",
+   "summary": "Abyss. Well of Souls, area level 79.",
+   "category": "pin",
+   "order": 11,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "Needs Kulemak's Invitation"
+  },
+  {
+   "id": "b12",
+   "kind": "check",
+   "name": "Atziri, the Red Queen",
+   "summary": "Found at the end of Atziri's Temple.",
+   "category": "pin",
+   "order": 12,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "No key needed"
+  },
+  {
+   "id": "b13",
+   "kind": "check",
+   "name": "Sevira, Sovereign of Silas",
+   "summary": "League boss. Sanguar Sanctuary, area level 80.",
+   "category": "pin",
+   "order": 13,
+   "spoiler": 1,
+   "missable": false,
+   "verification": {
+    "status": "checked",
+    "sources": [
+     "gamertagmythras",
+     "raiddex"
+    ],
+    "checkedAt": "2026-12"
+   },
+   "reward": "Needs Sevira's three Signets"
+  }
+ ]
+}
