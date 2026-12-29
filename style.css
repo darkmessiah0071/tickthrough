@@ -29,3 +29,20 @@ p{margin:10px 0;max-width:64ch}ul{padding-left:22px;max-width:68ch}li{margin:8px
 .shared .done{color:var(--soft)}
 footer{margin-top:80px;padding-top:18px;padding-bottom:40px;font-size:17px}footer a{margin-right:16px}
 @media (max-width:760px){.hero,.pair{grid-template-columns:minmax(0,1fr);gap:20px}.hero h1{margin-top:32px}.demo{margin-top:12px}.pair{margin-top:46px}.pair img{justify-self:start}h2{margin-top:46px}}
+
+/* FAQ additions */
+h3{font-size:22px;line-height:1.25;font-weight:700;margin:0 0 4px;text-wrap:balance}
+.qa{padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.qa p{margin:0}
+.qa .qlink{text-decoration:none}
+.qa .qlink:hover{text-decoration:underline}
+nav.topics{display:block;margin:28px 0 0}
+.topics ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;list-style:none;padding:0;margin:0;max-width:none}
+.topics li{margin:0}
+.topics a{display:flex;align-items:center;min-height:44px;line-height:1.25;text-wrap:balance}
+nav a[aria-current=page]{font-weight:700;text-decoration-color:currentColor}
+.qa:target h3,.qa:target{scroll-margin-top:12px}
+.qa:target h3{text-decoration:underline;text-decoration-color:var(--done);text-decoration-thickness:4px;text-underline-offset:4px}
+@media (max-width:760px){.topics ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}}
+@media (max-width:340px){header{gap:4px 12px}nav{gap:12px}}
+@media (max-width:760px){nav.topics ul{gap:10px 16px}.topics a{align-items:flex-start;min-height:44px;padding-top:4px;padding-bottom:4px}}

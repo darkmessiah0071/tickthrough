@@ -4,6 +4,8 @@
 
 It is for players on console or PC who want a checklist beside their game or guide. It runs in Chrome on a computer, not on phones.
 
+Tickthrough 1.1.2 needs Chrome 116 or later. It is not yet available on the Chrome Web Store. It does not read, change or connect to any game. It is not affiliated with, endorsed by, or sponsored by Rockstar Games, Take-Two Interactive or Grinding Gear Games.
+
 ## Supported games
 - Grand Theft Auto VI: 35 requirements for 100%, 55 trophies, 92 story missions, 28 missable extras
 - Path of Exile 2: 28 permanent campaign bonuses across six acts, 13 endgame bosses
@@ -14,11 +16,55 @@ It is for players on console or PC who want a checklist beside their game or gui
 - No account; progress stays in the browser
 
 ## Premium
-- $3.99 a month, $19.99 a year, or $34.99 once for lifetime use
+- $3.99 a month, $19.99 a year, or $34.99 once for lifetime use, in US dollars; tax may be added at checkout and there is no free trial. Payments go through ExtensionPay and Stripe.
 - Unlimited checkoffs, up to 100 profiles per game, sync between computers through Chrome, notes, own route order, missables placed in the mission list, read-only share links
+
+## Frequently asked questions
+### Does Tickthrough work offline?
+Yes, the checklists are included in the extension and your progress is saved in your browser, so you can tick items without an internet connection. Buying Premium, checking your licence, syncing and loading shared links need a connection.
+
+### How does Tickthrough warn me about missable items?
+The GTA VI Overview lists the next unfinished extras that will lock and names the mission where they lock, unless that mission is hidden to avoid spoilers. Each extra also tells you when to do it. None of the 28 GTA VI chapter extras are needed for 100% completion or trophies. Premium can place these extras inside your story mission list, just before the mission that locks them, using the "Missables first" option.
+
+### Does Tickthrough hide spoilers?
+Yes, spoiler-safe mode is on by default and hides later story missions, trophies related to the story and secret trophies and later Path of Exile 2 entries until you reveal them. Hidden items also stay hidden when you search for them by name.
+
+### Can I use Tickthrough for other games?
+Tickthrough does not let you add a separate game of your own. You can write goals for another game in the Goals tab of either included game, or ask us about adding a game through the support page.
+
+### Can I use Tickthrough if I play on a console?
+Yes, you can keep the checklist on your computer and tick things off while you play on a console. Open the list you want, then go to Settings and choose "Copy what is left" to copy the unfinished items as plain text. Paste that text into a message or notes app to read it on your phone.
+
+### How do I move Tickthrough to a new computer?
+Export a backup from Settings on your old computer, then import that file into Tickthrough on the new one. This works on both Basic and Premium. If you have Premium, you can instead sign in to the same Chrome sync account on the new computer and restore your purchase if Premium does not appear.
+
+### What happens when I reach 150 checkoffs on Basic?
+Tickthrough stops you adding new checkoffs and shows a message, but nothing you have recorded is deleted. You can still view, untick, search, copy and export your progress, and you can keep changing counters that are already above zero. Unticking an item, setting a counter back to zero or deleting one of your own goals frees a checkoff, or you can upgrade to Premium for unlimited checkoffs.
+
+### How do I cancel my subscription?
+Open Settings, then Plan and billing, then "Manage or cancel subscription". Monthly and yearly plans renew automatically until you cancel. After cancelling, Premium stays on until the end of the period you have paid for. The lifetime plan is a single payment, does not renew and lasts for as long as we offer Tickthrough.
+
+### What happens to my progress when Premium ends?
+Your progress is kept when you return to Basic. If you have more than 150 checkoffs, they all remain, but adding new ones requires freeing some checkoffs or getting Premium again. Extra profiles become view only, notes and your custom order are kept but hidden, and you can still export a backup.
+
+### Does Tickthrough collect my data?
+Your game progress is not sent to us. Premium progress is synced through your own Google account, under Google’s privacy policy. Tickthrough contacts ExtensionPay to check your plan and open payment pages, and ExtensionPay and Stripe handle your email address and payment details if you buy Premium or restore a purchase. We never see your full card number. Read more in the privacy policy.
+
+### Does Tickthrough work in Edge, Brave, Opera or Firefox?
+Google Chrome is the supported browser. Other Chromium-based browsers, such as Microsoft Edge, Brave and Opera, are not officially supported, and neither are Firefox or Safari.
+
+### Can I install Tickthrough on Android or iPhone?
+No, Tickthrough cannot be installed on Android or iPhone. On a phone you can read a copied list of remaining items or open a read-only share link.
+
+The full list of 60 answers is in the [Tickthrough FAQ](https://darkmessiah0071.github.io/tickthrough/faq.html).
 
 ## Pages
 - [Home](https://darkmessiah0071.github.io/tickthrough/)
+- [FAQ](https://darkmessiah0071.github.io/tickthrough/faq.html)
 - [Privacy policy](https://darkmessiah0071.github.io/tickthrough/privacy.html)
 - [Terms of service](https://darkmessiah0071.github.io/tickthrough/terms.html)
 - [Support](https://darkmessiah0071.github.io/tickthrough/support.html)
+
+## Contact
+- Email: imdarkmessiah007@gmail.com
+- GitHub Issues: https://github.com/darkmessiah0071/tickthrough/issues
