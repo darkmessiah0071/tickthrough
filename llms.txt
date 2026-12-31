@@ -4,7 +4,7 @@
 
 It is for players on console or PC who want a checklist beside their game or guide. It runs in Chrome on a computer, not on phones.
 
-Tickthrough 1.1.2 needs Chrome 116 or later. It is available on the Chrome Web Store: https://chromewebstore.google.com/detail/hjakbgkllbjafjafcjhpdeicdccelajb It does not read, change or connect to any game. It is not affiliated with, endorsed by, or sponsored by Rockstar Games, Take-Two Interactive or Grinding Gear Games.
+Tickthrough 1.1.2 needs Chrome 116 or later. It is available on the [Chrome Web Store](https://chromewebstore.google.com/detail/hjakbgkllbjafjafcjhpdeicdccelajb). It does not read, change or connect to any game. It is not affiliated with, endorsed by, or sponsored by Rockstar Games, Take-Two Interactive or Grinding Gear Games.
 
 ## Supported games
 - Grand Theft Auto VI: 35 requirements for 100%, 55 trophies, 92 story missions, 28 missable extras
